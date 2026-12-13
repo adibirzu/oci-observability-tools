@@ -40,7 +40,8 @@
         {"key": "LAQ", "title": "Query and search", "url": "https://docs.oracle.com/en-us/iaas/log-analytics/doc/query-search.html"},
         {"key": "LACMD", "title": "OCL command reference", "url": "https://docs.oracle.com/en-us/iaas/log-analytics/doc/command-reference.html"},
         {"key": "LASCH", "title": "Ingest with Connector Hub", "url": "https://docs.oracle.com/en-us/iaas/log-analytics/doc/ingest-logs-from-other-oci-services-using-service-connector.html"},
-        {"key": "LADET", "title": "Create alerts for detected events", "url": "https://docs.oracle.com/en-us/iaas/log-analytics/doc/create-alerts-detected-events.html"}
+        {"key": "LADET", "title": "Create alerts for detected events", "url": "https://docs.oracle.com/en-us/iaas/log-analytics/doc/create-alerts-detected-events.html"},
+        {"key": "LAOTLP", "title": "Upload OpenTelemetry logs", "url": "https://docs.oracle.com/en-us/iaas/log-analytics/doc/upload-opentelemetry-logs.html"}
       ]
     },
     {
@@ -53,7 +54,8 @@
       "docs": [
         {"key": "APM", "title": "Application Performance Monitoring", "url": "https://docs.oracle.com/en-us/iaas/application-performance-monitoring/home.htm"},
         {"key": "APMOTEL", "title": "Configure open-source tracing", "url": "https://docs.oracle.com/en-us/iaas/application-performance-monitoring/doc/configure-open-source-tracing-systems.html"},
-        {"key": "APMSYN", "title": "Synthetic monitoring", "url": "https://docs.oracle.com/en-us/iaas/application-performance-monitoring/doc/use-synthetic-monitoring.html"}
+        {"key": "APMSYN", "title": "Synthetic monitoring", "url": "https://docs.oracle.com/en-us/iaas/application-performance-monitoring/doc/use-synthetic-monitoring.html"},
+        {"key": "APMOTLP", "title": "Configure OpenTelemetry data sources", "url": "https://docs.oracle.com/en-us/iaas/application-performance-monitoring/doc/configure-opentelemetry.html"}
       ]
     },
     {

@@ -21,12 +21,14 @@ Catalog checked: 2026-10-09
 - **LACMD**: [OCL command reference](https://docs.oracle.com/en-us/iaas/log-analytics/doc/command-reference.html)
 - **LASCH**: [Ingest with Connector Hub](https://docs.oracle.com/en-us/iaas/log-analytics/doc/ingest-logs-from-other-oci-services-using-service-connector.html)
 - **LADET**: [Create alerts for detected events](https://docs.oracle.com/en-us/iaas/log-analytics/doc/create-alerts-detected-events.html)
+- **LAOTLP**: [Upload OpenTelemetry logs](https://docs.oracle.com/en-us/iaas/log-analytics/doc/upload-opentelemetry-logs.html)
 
 ## Application Performance Monitoring
 
 - **APM**: [Application Performance Monitoring](https://docs.oracle.com/en-us/iaas/application-performance-monitoring/home.htm)
 - **APMOTEL**: [Configure open-source tracing](https://docs.oracle.com/en-us/iaas/application-performance-monitoring/doc/configure-open-source-tracing-systems.html)
 - **APMSYN**: [Synthetic monitoring](https://docs.oracle.com/en-us/iaas/application-performance-monitoring/doc/use-synthetic-monitoring.html)
+- **APMOTLP**: [Configure OpenTelemetry data sources](https://docs.oracle.com/en-us/iaas/application-performance-monitoring/doc/configure-opentelemetry.html)
 
 ## Stack Monitoring
 

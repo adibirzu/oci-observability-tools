@@ -246,6 +246,9 @@ The declared version is `0.1.0`; published-release and real harness-load accepta
 Offline routing and temporary install/uninstall tests do not establish live loaded-agent behavior.
 The canonical recovery record is [docs/agent-handoff.md](docs/agent-handoff.md).
 
+For the offline C37/C43/C2 triple-sink configuration builder and correlated synthetic
+OTLP payloads, see [the E2E contract](references/e2e-telemetry.md).
+
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

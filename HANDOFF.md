@@ -30,6 +30,7 @@ Prerequisites (from `README.md` lines 175-182 and 238): Python 3.10 or newer, a 
 
 ```sh
 git clone https://github.com/adibirzu/oci-observability-tools.git && cd oci-observability-tools
+# use a Python 3.10 or newer interpreter (pyproject.toml requires it); if python3 is older, name one explicitly, e.g. python3.11
 python3 -m venv .venv && . .venv/bin/activate
 python -m pip install -e ".[dev]"
 make check

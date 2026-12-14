@@ -16,7 +16,7 @@ Updated: 2026-12-14 from `main` at `0421ba34e16551f178682322de1db4c3df906dc0`. F
   - 6163313 2026-10-12 Merge branch 'main' into docs/observability-skills-evidence
 
 ## Next
-1. unknown: no NEXT.md, STATUS.md or open PR found; the owner must state the next step here.
+1. Read `HANDOVER.md` (2026-12-13 Wave-2 E2E audit): it records runtime Collector validation and correlated readback as the remaining follow-up (lines 31-33 and 60-61). The owner must confirm whether that is still current; no NEXT.md or open PR was found.
 
 ## Branch and PR
 - Base: `main` at `0421ba34e16551f178682322de1db4c3df906dc0`.
@@ -26,17 +26,20 @@ Updated: 2026-12-14 from `main` at `0421ba34e16551f178682322de1db4c3df906dc0`. F
   - none
 
 ## Resume
+Prerequisites (from `README.md` lines 175-182 and 238): Python 3.10 or newer, a virtual environment with the development packages, and shellcheck.
+
 ```sh
 git clone https://github.com/adibirzu/oci-observability-tools.git && cd oci-observability-tools
+python3 -m venv .venv && . .venv/bin/activate
+python -m pip install -e ".[dev]"
 make check
 make test
 make build
-python3 -m pytest
 ```
 - CI workflows: ci.yml.
 
 ## Do not repeat
-- unknown: no record of failed attempts or already-green checks was found in the repo.
+- `HANDOVER.md` (lines 35-49) records the failed attempts and the passing checks, including a passing `make check` (lines 63-64) on 2026-12-13. That is historical evidence for that revision, not a result for the base commit above.
 
 ## Model or lane
 - Follow fleet policy: the author and the reviewer come from different model families; Adi decides merges and deploys.
@@ -44,5 +47,6 @@ python3 -m pytest
 
 ## Pointers
 - Status owner: unknown.
+- Detailed record: `HANDOVER.md`; this file is the short resume index.
 - Other state files present: `CHANGELOG.md`, `AGENTS.md`, `CLAUDE.md`.
-- Re-check with `python3 -I tools/hl-handoff-audit.py --check --repo .` from harness-library.
+- Re-check with `python3 -I <path to harness-library>/tools/hl-handoff-audit.py --check --repo <path to this checkout>`.
